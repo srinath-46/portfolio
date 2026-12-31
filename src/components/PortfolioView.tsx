@@ -98,7 +98,9 @@ export default function PortfolioView() {
           />
           <img
             src="/images/headshot.png"
-            alt="Portrait of Srinath L"
+            alt="Srinath L — Cybersecurity, AI/ML & Full Stack Developer"
+            fetchPriority="high"
+            decoding="async"
             data-build="pop"
             className="headshot-fade relative z-10 h-auto w-[76%] max-w-[380px] object-contain grayscale contrast-125 sm:w-[82%] lg:max-h-[78vh] lg:w-auto"
           />
